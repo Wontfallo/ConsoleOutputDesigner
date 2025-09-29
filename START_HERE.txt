@@ -1,0 +1,26 @@
+🚀 QUICK START - Tailset Sintering Tally Application
+
+Copy and paste these PowerShell commands in order:
+
+STEP 1 - Install required packages:
+   pip install -r requirements.txt
+
+STEP 2 - Start the application:
+   streamlit run app.py
+
+STEP 3 - Open your web browser and go to:
+   http://localhost:8501
+
+The application will show you the main dashboard. Use the sidebar to navigate between pages.
+
+📖 TO VIEW THE FULL README:
+   python -m http.server 8000
+   Then open: http://localhost:8000/README.md
+
+🛠️ TROUBLESHOOTING:
+- If you get permission errors, right-click PowerShell and "Run as Administrator"
+- Make sure your All_Tables_FFROM_ACCESS_SQL.db file is in this folder
+- If port 8501 is busy, the app will tell you to use a different port
+- Close PowerShell with Ctrl+C to stop the application
+
+The README.md file has detailed setup instructions and help if you need it.
